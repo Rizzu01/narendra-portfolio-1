@@ -1,0 +1,712 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Perfect Team - Create The Best Team</title>
+    <!-- Bootstrap 5.2 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+   <!-- AOS-->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <!-- Custom Style-Sheet -->
+    <link rel="stylesheet" href="./css/style.css">
+    <link rel="stylesheet" href="./css/loader.css">
+    <link rel="stylesheet" href="./css/responsive.css">
+  
+</head>
+<body>
+
+ <div class="loader-wrapper">
+        <div class="loader-container">
+            <div class="loader">
+                <div class="glow-effect"></div>
+            </div>
+            
+            <div class="loader-text">Loading</div>
+            
+            <div class="progress-bar">
+                <div class="progress-fill"></div>
+            </div>
+            
+            <div class="dots">
+                <div class="dot"></div>
+                <div class="dot"></div>
+                <div class="dot"></div>
+            </div>
+        </div>
+
+       
+    </div>
+    <!-- Navigation -->
+
+    <header id="header">
+             <div class="container">
+        <nav class="navbar navbar-expand-lg navbar-light bg-white">
+        
+                <a class="navbar-brand" href="#">Narendra</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav mx-auto" style="gap: 20px;">
+                        <li class="nav-item">
+                            <a class="nav-link active" href="#">HOME</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">ABOUT US</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">Portfolio</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">Contact Us</a>
+                        </li>
+                    </ul>
+                    <div class="d-flex">
+                        <a class="cta-button btn " style="margin-bottom: 0;" href="#">Contact Us</a>
+                    </div>
+                </div>
+        
+        </nav>
+          </div>
+    </header>
+
+   
+
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <div class="container">
+            <h1 class="hero-heading">
+                Hello<br>
+                I'am <span class="highlight-word">Narendra</span> 
+            </h1>
+            <p class="hero-subtext">
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed diam nonummy nibh euismod tincidunt ut laoreet dolore magna aliquam erat volutpat.
+            </p>
+            <button class="cta-button btn">Hire Me</button>
+            
+            <!-- Team Illustration -->
+          <div class="single-team-member">
+    <img src="./images/hero-img.svg" alt="Team member">
+</div>
+        </div>
+    </section>
+
+     <section id="about">
+        <div class="about-container">
+            <div class="about-content">
+                <h2>About Us</h2>
+                <p>We are a <span class="highlight">passionate team</span> dedicated to delivering exceptional experiences and innovative solutions. Our journey began with a simple vision: to create meaningful connections and drive positive change in everything we do.</p>
+                
+                <p>With years of expertise and a commitment to excellence, we've built a reputation for quality, reliability, and customer satisfaction. Our approach combines cutting-edge technology with human-centered design to deliver results that exceed expectations.</p>
+                
+                 <a class="cta-button btn " style="margin-bottom: 0;" href="#">Download Resume</a>
+                
+              
+            </div>
+            
+            <div class="about-image">
+                <img src="./images/about-img.svg" alt="About Us - Team collaboration">
+            </div>
+        </div>
+    </section>
+
+
+    <div class="portfolio-section">
+        <div class="portfolio-header">
+            <h1 class="portfolio-title">My Portfolio</h1>
+            <p class="portfolio-subtitle">Showcasing creativity through motion & design</p>
+        </div>
+
+        <div class="tabs-container">
+            <div class="tab-buttons">
+                <button class="tab-button active" data-tab="videos">
+                    Video Projects
+                </button>
+                <button class="tab-button" data-tab="designs">
+                    UI/UX & Graphics
+                </button>
+            </div>
+
+            <!-- Video Tab Content -->
+            <div class="tab-content active" id="videos">
+                <div class="video-grid">
+                    <div class="video-item" data-video="76979871">
+                        <div class="video-thumbnail"></div>
+                        <h3 class="video-title">Brand Identity Animation</h3>
+                        <p class="video-description">Dynamic logo animation showcasing brand transformation with fluid motion graphics.</p>
+                    </div>
+                    
+                    <div class="video-item" data-video="147365861">
+                        <div class="video-thumbnail"></div>
+                        <h3 class="video-title">Product Showcase Reel</h3>
+                        <p class="video-description">Cinematic product presentation featuring advanced lighting and composition techniques.</p>
+                    </div>
+                    
+                    <div class="video-item" data-video="158148793">
+                        <div class="video-thumbnail"></div>
+                        <h3 class="video-title">Motion Graphics Demo</h3>
+                        <p class="video-description">Experimental motion design exploring typography, color, and geometric patterns.</p>
+                    </div>
+                    
+                    <div class="video-item" data-video="76979871">
+                        <div class="video-thumbnail"></div>
+                        <h3 class="video-title">App Interface Animation</h3>
+                        <p class="video-description">Smooth UI transitions and micro-interactions for mobile application design.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Design Tab Content -->
+            <div class="tab-content" id="designs">
+                <div class="design-grid">
+                    <div class="design-item" data-image="https://images.unsplash.com/photo-1558655146-9f40138edfeb?w=600&h=400&fit=crop">
+                        <div class="design-image" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);"></div>
+                        <div class="design-info">
+                            <div class="design-category">UI Design</div>
+                            <h3 class="design-title">E-commerce Dashboard</h3>
+                            <p class="design-description">Clean and intuitive admin dashboard design with advanced data visualization.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="design-item" data-image="https://images.unsplash.com/photo-1558655146-d09347e92766?w=600&h=400&fit=crop">
+                        <div class="design-image" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);"></div>
+                        <div class="design-info">
+                            <div class="design-category">Branding</div>
+                            <h3 class="design-title">Tech Startup Identity</h3>
+                            <p class="design-description">Complete brand identity including logo, color palette, and visual guidelines.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="design-item" data-image="https://images.unsplash.com/photo-1558655146-9f40138edfeb?w=600&h=400&fit=crop">
+                        <div class="design-image" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);"></div>
+                        <div class="design-info">
+                            <div class="design-category">UX Design</div>
+                            <h3 class="design-title">Mobile Banking App</h3>
+                            <p class="design-description">User-centered mobile app design focusing on security and ease of use.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="design-item" data-image="https://images.unsplash.com/photo-1558655146-d09347e92766?w=600&h=400&fit=crop">
+                        <div class="design-image" style="background: linear-gradient(135deg, #fa709a 0%, #fee140 100%);"></div>
+                        <div class="design-info">
+                            <div class="design-category">Graphic Design</div>
+                            <h3 class="design-title">Event Poster Series</h3>
+                            <p class="design-description">Bold and vibrant poster designs for music festival promotional campaign.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="design-item" data-image="https://images.unsplash.com/photo-1558655146-9f40138edfeb?w=600&h=400&fit=crop">
+                        <div class="design-image" style="background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%);"></div>
+                        <div class="design-info">
+                            <div class="design-category">Web Design</div>
+                            <h3 class="design-title">Portfolio Website</h3>
+                            <p class="design-description">Responsive portfolio website with advanced animations and interactions.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="design-item" data-image="https://images.unsplash.com/photo-1558655146-d09347e92766?w=600&h=400&fit=crop">
+                        <div class="design-image" style="background: linear-gradient(135deg, #ff9a9e 0%, #fecfef 100%);"></div>
+                        <div class="design-info">
+                            <div class="design-category">Illustration</div>
+                            <h3 class="design-title">Digital Art Collection</h3>
+                            <p class="design-description">Abstract digital illustrations exploring color theory and composition.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal for enlarged content -->
+    <div class="modal" id="contentModal">
+        <div class="modal-content">
+            <button class="modal-close">&times;</button>
+            <div id="modalBody"></div>
+        </div>
+    </div>
+
+      <section class="testimonial-section">
+        <div class="container">
+            <h2 class="section-title">What Clients Say</h2>
+            <p class="section-subtitle">Trusted by amazing people and companies</p>
+
+            <div class="testimonial-slider">
+                <div class="testimonial-container">
+                    <div class="testimonial-item active">
+                        <p class="testimonial-text">"Working with this team transformed our business completely. The design quality and attention to detail exceeded all expectations. Highly recommended!"</p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">👩</div>
+                            <div class="author-info">
+                                <div class="author-name">Sarah Johnson</div>
+                                <div class="author-title">CEO, TechFlow</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="testimonial-item">
+                        <p class="testimonial-text">"Outstanding creativity and professionalism. Our website redesign increased conversions by 150%. The team delivered beyond our expectations!"</p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">👨</div>
+                            <div class="author-info">
+                                <div class="author-name">Michael Chen</div>
+                                <div class="author-title">Marketing Director</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="testimonial-item">
+                        <p class="testimonial-text">"From concept to execution, everything was perfect. The team understood our vision and brought it to life beautifully. Amazing work!"</p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">👩</div>
+                            <div class="author-info">
+                                <div class="author-name">Emily Rodriguez</div>
+                                <div class="author-title">Creative Director</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="testimonial-item">
+                        <p class="testimonial-text">"Professional, timely, and innovative. The project was delivered on time and within budget. Couldn't be happier with the results!"</p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">👨</div>
+                            <div class="author-info">
+                                <div class="author-name">David Thompson</div>
+                                <div class="author-title">Operations Manager</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="slider-controls">
+                    <button class="nav-arrow" id="prevBtn">‹</button>
+                    <div class="nav-dots">
+                        <div class="nav-dot active" data-slide="0"></div>
+                        <div class="nav-dot" data-slide="1"></div>
+                        <div class="nav-dot" data-slide="2"></div>
+                        <div class="nav-dot" data-slide="3"></div>
+                    </div>
+                    <button class="nav-arrow" id="nextBtn">›</button>
+                </div>
+            </div>
+
+            <div class="stats-grid">
+                <div class="stat-item">
+                    <div class="stat-number">150+</div>
+                    <div class="stat-label">Happy Clients</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">250+</div>
+                    <div class="stat-label">Projects Done</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">98%</div>
+                    <div class="stat-label">Satisfaction</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">5+</div>
+                    <div class="stat-label">Years Experience</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+      <section id="contact">
+          <div class="contact-wrapper">
+            <div class="illustration-side">
+                <!-- Vector illustration placeholder - replace with your actual image -->
+               <img src="./images/contact.svg" alt="">
+          
+                <div class="illustration-text">
+                    <h2>Let's Connect!</h2>
+                    <p>Have a project in mind or just want to say hello? I'd love to hear from you.</p>
+                </div>
+            </div>
+          
+            <div class="form-side">
+                <h1>Contact Me</h1>
+          
+                <form id="contactForm">
+                    <div class="form-group">
+                        <label for="name">Your Name</label>
+                        <input type="text" id="name" name="name" placeholder="John Doe" required>
+                    </div>
+          
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" name="email" placeholder="john@example.com" required>
+                    </div>
+          
+                    <div class="form-group">
+                        <label for="subject">Subject</label>
+                        <input type="text" id="subject" name="subject" placeholder="What's this about?">
+                    </div>
+          
+                    <div class="form-group">
+                        <label for="message">Your Message</label>
+                        <textarea id="message" name="message" placeholder="Hello, I'd like to talk about..." required></textarea>
+                    </div>
+          
+                    <button type="submit">Send Message</button>
+                </form>
+          
+              
+            </div>
+              </div>
+      </section>
+<footer id="footer-main">
+    <div id="footer-container">
+        <div id="footer-links">
+            <a href="#" class="footer-link">Home</a>
+            <a href="#" class="footer-link">Portfolio</a>
+            <a href="#" class="footer-link">Services</a>
+            <a href="#" class="footer-link">Contact</a>
+        </div>
+        
+        <div id="footer-social">
+            <a href="#" class="social-icon">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z" fill="currentColor"/>
+                </svg>
+            </a>
+            <a href="#" class="social-icon">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M22.675 0H1.325C.593 0 0 .593 0 1.325v21.351C0 23.407.593 24 1.325 24H12.82v-9.294H9.692v-3.622h3.128V8.413c0-3.1 1.893-4.788 4.659-4.788 1.325 0 2.463.099 2.795.143v3.24l-1.918.001c-1.504 0-1.795.715-1.795 1.763v2.313h3.587l-.467 3.622h-3.12V24h6.116c.73 0 1.323-.593 1.323-1.325V1.325C24 .593 23.407 0 22.675 0z" fill="currentColor"/>
+                </svg>
+            </a>
+            <a href="#" class="social-icon">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M23.953 4.57a10 10 0 01-2.825.775 4.958 4.958 0 002.163-2.723 10.054 10.054 0 01-3.127 1.184 4.92 4.92 0 00-8.384 4.482C7.69 8.095 4.067 6.13 1.64 3.162a4.822 4.822 0 00-.666 2.475c0 1.71.87 3.213 2.188 4.096a4.904 4.904 0 01-2.228-.616v.06a4.923 4.923 0 003.946 4.827 4.996 4.996 0 01-2.212.085 4.936 4.936 0 004.604 3.417 9.867 9.867 0 01-6.102 2.105c-.39 0-.779-.023-1.17-.067a13.995 13.995 0 007.557 2.209c9.053 0 13.998-7.496 13.998-13.985 0-.21 0-.42-.015-.63A9.935 9.935 0 0024 4.59z" fill="currentColor"/>
+                </svg>
+            </a>
+        </div>
+        
+        <p id="footer-copyright">
+            © 2023 Your Name. All rights reserved.
+        </p>
+    </div>
+</footer>
+
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <!-- Bootstrap JS Bundle with Popper -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script></script>
+
+    <script>
+$(window).scroll(function() {
+    var scroll = $(window).scrollTop();
+    if (scroll >= 60) {
+        $('#header').addClass("fix-header");
+    } else {
+        $('#header').removeClass("fix-header");
+    }
+});
+</script>
+
+    <script>
+        function restartAnimation() {
+            const container = document.querySelector('.loader-container');
+            container.style.animation = 'none';
+            container.offsetHeight; // Trigger reflow
+            container.style.animation = null;
+            
+            // Restart all child animations
+            const animatedElements = container.querySelectorAll('*');
+            animatedElements.forEach(el => {
+                el.style.animation = 'none';
+                el.offsetHeight;
+                el.style.animation = null;
+            });
+        }
+
+        // Auto-hide loader after 4 seconds (for demo purposes)
+        setTimeout(() => {
+            document.querySelector('.loader-wrapper').style.display = 'none';
+            document.querySelector('.loader-text').textContent = 'Ready!';
+        }, 1000);
+    </script>
+
+
+<script>
+        // Tab switching functionality
+        const tabButtons = document.querySelectorAll('.tab-button');
+        const tabContents = document.querySelectorAll('.tab-content');
+
+        tabButtons.forEach(button => {
+            button.addEventListener('click', () => {
+                const targetTab = button.getAttribute('data-tab');
+                
+                // Remove active class from all buttons and contents
+                tabButtons.forEach(btn => btn.classList.remove('active'));
+                tabContents.forEach(content => content.classList.remove('active'));
+                
+                // Add active class to clicked button and corresponding content
+                button.classList.add('active');
+                document.getElementById(targetTab).classList.add('active');
+            });
+        });
+
+        // Modal functionality
+        const modal = document.getElementById('contentModal');
+        const modalBody = document.getElementById('modalBody');
+        const modalClose = document.querySelector('.modal-close');
+
+        // Video items click handler
+        document.querySelectorAll('.video-item').forEach(item => {
+            item.addEventListener('click', () => {
+                const videoId = item.getAttribute('data-video');
+                modalBody.innerHTML = `
+                    <iframe class="modal-video" 
+                            src="https://player.vimeo.com/video/${videoId}?autoplay=1&color=00E676" 
+                            frameborder="0" 
+                            allow="autoplay; fullscreen; picture-in-picture" 
+                            allowfullscreen>
+                    </iframe>
+                `;
+                modal.classList.add('active');
+                document.body.style.overflow = 'hidden';
+            });
+        });
+
+        // Design items click handler
+        document.querySelectorAll('.design-item').forEach(item => {
+            item.addEventListener('click', () => {
+                const imageUrl = item.getAttribute('data-image');
+                const title = item.querySelector('.design-title').textContent;
+                modalBody.innerHTML = `
+                    <div style="text-align: center;">
+                        <img class="modal-image" src="${imageUrl}" alt="${title}" style="margin-bottom: 1rem;">
+                        <h3 style="color: var(--text-primary); margin-bottom: 0.5rem;">${title}</h3>
+                        <p style="color: var(--primary-green);">Click and drag to explore the design</p>
+                    </div>
+                `;
+                modal.classList.add('active');
+                document.body.style.overflow = 'hidden';
+            });
+        });
+
+        // Close modal functionality
+        function closeModal() {
+            modal.classList.remove('active');
+            document.body.style.overflow = 'auto';
+            modalBody.innerHTML = '';
+        }
+
+        modalClose.addEventListener('click', closeModal);
+
+        modal.addEventListener('click', (e) => {
+            if (e.target === modal) {
+                closeModal();
+            }
+        });
+
+        // Keyboard navigation
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape' && modal.classList.contains('active')) {
+                closeModal();
+            }
+        });
+
+        // Add hover effects and animations
+        document.querySelectorAll('.video-item, .design-item').forEach(item => {
+            item.addEventListener('mouseenter', function() {
+                this.style.transform = 'translateY(-10px) scale(1.02)';
+            });
+            
+            item.addEventListener('mouseleave', function() {
+                this.style.transform = 'translateY(0) scale(1)';
+            });
+        });
+
+        // Smooth scroll behavior for better UX
+        document.documentElement.style.scrollBehavior = 'smooth';
+    </script>
+    
+    <script>
+        // Testimonial Slider JavaScript
+document.addEventListener('DOMContentLoaded', function() {
+    const testimonialItems = document.querySelectorAll('.testimonial-item');
+    const navDots = document.querySelectorAll('.nav-dot');
+    const prevBtn = document.getElementById('prevBtn');
+    const nextBtn = document.getElementById('nextBtn');
+    
+    let currentSlide = 0;
+    let autoPlayInterval;
+    const autoPlayDelay = 5000; // 5 seconds
+    
+    // Initialize slider
+    function initSlider() {
+        showSlide(0);
+        startAutoPlay();
+    }
+    
+    // Show specific slide
+    function showSlide(index) {
+        // Remove active class from all items and dots
+        testimonialItems.forEach(item => item.classList.remove('active'));
+        navDots.forEach(dot => dot.classList.remove('active'));
+        
+        // Add active class to current slide and dot
+        testimonialItems[index].classList.add('active');
+        navDots[index].classList.add('active');
+        
+        currentSlide = index;
+    }
+    
+    // Next slide function
+    function nextSlide() {
+        const next = (currentSlide + 1) % testimonialItems.length;
+        showSlide(next);
+    }
+    
+    // Previous slide function
+    function prevSlide() {
+        const prev = (currentSlide - 1 + testimonialItems.length) % testimonialItems.length;
+        showSlide(prev);
+    }
+    
+    // Start auto-play
+    function startAutoPlay() {
+        autoPlayInterval = setInterval(nextSlide, autoPlayDelay);
+    }
+    
+    // Stop auto-play
+    function stopAutoPlay() {
+        clearInterval(autoPlayInterval);
+    }
+    
+    // Restart auto-play
+    function restartAutoPlay() {
+        stopAutoPlay();
+        startAutoPlay();
+    }
+    
+    // Event listeners for navigation arrows
+    nextBtn.addEventListener('click', function() {
+        nextSlide();
+        restartAutoPlay();
+    });
+    
+    prevBtn.addEventListener('click', function() {
+        prevSlide();
+        restartAutoPlay();
+    });
+    
+    // Event listeners for navigation dots
+    navDots.forEach((dot, index) => {
+        dot.addEventListener('click', function() {
+            showSlide(index);
+            restartAutoPlay();
+        });
+    });
+    
+    // Pause auto-play on hover
+    const testimonialSlider = document.querySelector('.testimonial-slider');
+    testimonialSlider.addEventListener('mouseenter', stopAutoPlay);
+    testimonialSlider.addEventListener('mouseleave', startAutoPlay);
+    
+    // Touch/swipe support for mobile
+    let startX = 0;
+    let endX = 0;
+    
+    testimonialSlider.addEventListener('touchstart', function(e) {
+        startX = e.touches[0].clientX;
+        stopAutoPlay();
+    });
+    
+    testimonialSlider.addEventListener('touchmove', function(e) {
+        endX = e.touches[0].clientX;
+    });
+    
+    testimonialSlider.addEventListener('touchend', function() {
+        const threshold = 50; // Minimum swipe distance
+        const swipeDistance = startX - endX;
+        
+        if (Math.abs(swipeDistance) > threshold) {
+            if (swipeDistance > 0) {
+                // Swiped left - next slide
+                nextSlide();
+            } else {
+                // Swiped right - previous slide
+                prevSlide();
+            }
+        }
+        
+        restartAutoPlay();
+    });
+    
+    // Keyboard navigation
+    document.addEventListener('keydown', function(e) {
+        if (e.key === 'ArrowLeft') {
+            prevSlide();
+            restartAutoPlay();
+        } else if (e.key === 'ArrowRight') {
+            nextSlide();
+            restartAutoPlay();
+        }
+    });
+    
+    // Initialize the slider
+    initSlider();
+    
+    // Counter animation for stats (bonus feature)
+    function animateCounters() {
+        const statNumbers = document.querySelectorAll('.stat-number');
+        
+        statNumbers.forEach(stat => {
+            const target = parseInt(stat.textContent.replace(/\D/g, ''));
+            const suffix = stat.textContent.replace(/\d/g, '');
+            let current = 0;
+            const increment = target / 50; // Animation duration
+            
+            const updateCounter = () => {
+                if (current < target) {
+                    current += increment;
+                    stat.textContent = Math.floor(current) + suffix;
+                    requestAnimationFrame(updateCounter);
+                } else {
+                    stat.textContent = target + suffix;
+                }
+            };
+            
+            updateCounter();
+        });
+    }
+    
+    // Trigger counter animation when stats come into view
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                animateCounters();
+                observer.unobserve(entry.target);
+            }
+        });
+    });
+    
+    const statsGrid = document.querySelector('.stats-grid');
+    if (statsGrid) {
+        observer.observe(statsGrid);
+    }
+});
+    </script>
+
+        <script>
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            // Form submission logic would go here
+            alert('Thank you for your message! I will get back to you soon.');
+            this.reset();
+        });
+    </script>
+
+</body>
+</html>

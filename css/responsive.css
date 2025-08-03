@@ -1,0 +1,153 @@
+        @media (min-width: 1400px) {
+            .about-content h2 {
+                font-size: 3.5rem;
+            }
+
+            .about-content p {
+                font-size: 1.2rem;
+            }
+
+            .about-image img {
+                height: 60%;
+            }
+        }
+
+
+            @media (max-width: 992px) {
+            .hero-heading {
+                font-size: 3rem;
+            }
+            
+            body::before, body::after {
+                width: 150px;
+                opacity: 0.5;
+            }
+        }
+
+        
+      
+      @media (max-width: 768px) {
+
+
+        .hero-heading {
+                font-size: 2.5rem;
+            }
+            
+            .hero-subtext {
+                font-size: 1rem;
+                padding: 0 20px;
+            }
+            
+            body::before, body::after {
+                display: none;
+            }
+            
+            .team-member {
+                width: 45%;
+                margin-bottom: 30px;
+            }
+            #about {
+                padding: 60px 15px;
+            }
+
+            .about-container {
+                grid-template-columns: 1fr;
+                gap: 40px;
+                text-align: center;
+            }
+
+            .about-content {
+                padding-right: 0;
+                order: 2;
+            }
+
+            .about-content h2 {
+                font-size: 2.5rem;
+            }
+
+            .about-content h2::after {
+                left: 50%;
+                transform: translateX(-50%);
+            }
+
+            .about-image {
+                order: 2;
+            }
+
+            .about-image img {
+                height: 400px;
+            }
+
+            .about-stats {
+                justify-content: center;
+            }
+
+
+        }
+
+
+
+               @media (max-width: 576px) {
+            .hero-heading {
+                font-size: 2rem;
+            }
+            
+            .highlight-word::after {
+                top: -10px;
+                height: 30px;
+            }
+            
+            .highlight-word::before {
+                height: 40px;
+            }
+
+             .single-team-member img {
+        max-width: 92vw;
+        border-radius: 12px;
+    }
+    .single-team-member {
+        margin: 1.2rem 0;
+    }
+
+
+
+        }
+
+          @media (max-width: 480px) {
+            #about {
+                padding: 40px 15px;
+            }
+
+            .about-container {
+                gap: 30px;
+            }
+
+            .about-content h2 {
+                font-size: 2rem;
+                margin-bottom: 15px;
+            }
+
+            .about-content p {
+                font-size: 1rem;
+                margin-bottom: 15px;
+            }
+
+            .about-image img {
+                height: 300px;
+            }
+
+            .about-stats {
+                flex-direction: column;
+                gap: 20px;
+            }
+
+            .stat-number {
+                font-size: 1.5rem;
+            }
+
+            .stat-label {
+                font-size: 0.8rem;
+            }
+        }
+
+
